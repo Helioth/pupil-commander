@@ -1,0 +1,72 @@
+# Changelog
+
+This page describes version 1.3.0. The history of the older versions, back to the first one in August 2011, is in [`VersionHistory.txt`](../src/PupilCommander/VersionHistory.txt). The program shows it in **Tool > Version history**.
+
+## 1.3.0 (27 December 2026)
+
+The source code was reorganised after the game had closed. The windows, the database and the results stay the same, except for the changes below.
+
+**How it was checked.** The windows, the calculations, the database and the files were compared with version 1.2.11 under Wine. The network part was compared on a local imitation of the game. This version has not been tried on a real Windows computer, nor on the real servers.
+
+### Program
+
+- .NET Framework 4.8 replaces 2.0.
+- System.Data.SQLite 1.0.119 replaces 1.0.77. The libraries are now files beside the program instead of being extracted at the first start.
+- Microsoft Visual Basic PowerPacks is no longer needed.
+
+### Bugs fixed: creation and training
+
+- After the creation of a unique pupil, the program believed that a creation was still running.
+- The number of threads chosen by the user was ignored when it was lower than the number of processors.
+- A network failure right after the login was taken for a missing pupil, which could then be erased.
+- When the training ended by itself after 15 seconds, the remaining pupils still fought. The trainings done are now also saved after **STOP**.
+- The state of the servers seen by the first training was used again by the next ones.
+- An error page of a server was taken for an IP ban.
+- The scheduler compared the hours and the minutes separately. It now uses the real times, and the **FIGHTS** button comes back after a pause.
+- With an order of servers, the servers were checked again and again. They are now checked once for each new server.
+- Error messages were lost when several arrived together.
+- The speed was shown as "NaN" at the start of a training.
+
+### Bugs fixed: database and settings
+
+- A name or a password with an apostrophe broke the SQL requests.
+- An import with a wrong line stopped in the middle. The whole file is now checked first. Unknown servers are refused, and files with Unix line endings are accepted.
+- An import could be started twice.
+- Masters appeared several times in the list with the "all" filter.
+- A line without the form `SERVER;name` in the list of opponents crashed the window and lost the settings. It is now left out.
+- **CHECK YOUR OPPONENTS** forgot the fight settings that were not saved yet.
+- The delay and the other number fields could not be typed normally.
+- Closing the window of the unique pupil without **OK** left its box ticked.
+- Removing all the graphic codes did not count as a change to save.
+- *Copy* in the deletion window did not copy the list.
+
+### Bugs fixed: search engine and predictor
+
+- Crossing out the second or the third dog had no effect. It now means fewer than two or three dogs.
+- A database with a single pupil was refused.
+- An invalid number crashed the search. An empty level gave no message.
+- The scatter plot failed when all the brutes had the same number of pets and specialities.
+- The search engine and the predictor could mix their calculations. A calculation now also stops when its window closes.
+- Clicking on a second brute in the results showed its name with the values of another level.
+- The predictor showed the wrong brute when it was opened from the brute manager while the search engine was open.
+
+### Bugs fixed: brute manager
+
+- A rank such as 1,234 could be read as 11,234.
+- **ADD BRUTE TO DATABASE** looked available without a name, or for a brute already in the database.
+- Nothing was said when the server refused a new password or did not confirm a registration.
+- The tooltips disappeared after a download.
+- A brute added with a typed master was stored with the master "na".
+- The icons beside the masters did not react when the program was started with `-create` or `-fights`.
+
+### Texts
+
+- "You IP" is now "Your IP", "tournement" is "tournament" and "statisticalfigures" is "statistical figures".
+- A missing brute is announced as a missing brute, and no longer as a missing master.
+
+### Source code
+
+- The main form had 3,760 lines, and the other windows used its public variables. Its work is now divided between small classes that do not share public variables: see [Architecture](Architecture.md).
+- `Option Strict` is on everywhere. There is no `GoTo` and no empty `Catch` left.
+- The SQL requests use parameters.
+- Procedures without any caller, disabled code and unused pictures were removed.

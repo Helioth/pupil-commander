@@ -1,0 +1,16 @@
+Pupil Commander host configuration (example only)
+==================================================
+
+This file intentionally contains placeholders and no working credentials.
+
+Required for the historical web host:
+- ASP.NET hosting.
+- Host/login URL: <configure locally>
+- Application URL: <configure locally>
+- FTP/SFTP endpoint: <configure locally>
+- Username: <configure locally>
+- Password: <store locally; never commit>
+
+If maintaining a server-free version, update the relevant version/host configuration using your own current hosting provider.
+
+Do not put passwords, access tokens, private email addresses, or other secrets in this file or in version control. Keep real configuration in a local file excluded from Git.

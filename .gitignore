@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+
+# The program writes its database, its exports and its reset script next to the executable
+*.s3db
+*.s3db-journal
+*.EXPORT.TXT
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+*~

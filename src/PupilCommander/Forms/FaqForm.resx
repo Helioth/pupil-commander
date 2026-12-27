@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="FaqMenu.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="FaqText.Text" xml:space="preserve">
+    <value>********************************************************** 
+**********************************************************
+1) Pupil-Commander specific FAQ:
+**********************************************************
+**********************************************************
+
+==========================================================
+What is Pupil Commander all about?
+==========================================================
+
+Pupil Commander allows to create pupils that do give experience points to your brutes.
+Moreover you have control over the names of your pupils, and their appearance. Any appearance can be generated (including black brutes, invisible brutes, special poses, etc).
+You can as well use the tool in order to create a unique custom brute.
+Pupils that give XP are then stored in a database, and Pupil Commander can run their daily fights very quickly.
+Pupil Commander provides as well a built-in database manager that allows to sort/filter/delete/import/export pupils.
+You can therefore as well use Pupil Commander in order to train manually created pupils that for example didn't give XP.
+Finally, export format of Pupil Commander is compatible with the MyBrute Search Engine so that you can very straightforwardly explore the future of your pupils with a plain Pupil Commander database export.
+ 
+Creating XP pupils however comes to a cost.
+First requirement is to have a dynamic IP.
+Second requirement is to define a router reconnect batch file in order to automatically reset your router so that you receive a new IP after each router reset.
+ 
+For more general information please have a look at the FAQ from the main menus of Pupil Commander.
+ 
+==========================================================
+What are the files required for Pupil Commander?
+==========================================================
+
+To start off, you only need the executable file.
+First time you'll run Pupil Commander a few *.dll files and a *.s3db file will be created.
+The *.s3db file is your database (sqlite open format) where all pupils, opponents, configuration will be stored.
+The package contains as well a "PupilCommander-RouterReset.bat" file which you'll have to configure in order to automatically reset your router. You can change as well the file name for this router reconnect file from Pupil Commander user interface (but the router reconnect file should stay in the same directory as the executable).
+ 
+========================================================== 
+I had Pupil Commander working fine on a 32 bit system, then have copied everything on a 64 bit system and it doesn't work anymore!
+==========================================================
+
+Please erase the *.dll files and reopen the tool. It should now work (it will output the 64 bit compatible *.dll files instead of the 32 bit compatible *.dll files).
+ 
+==========================================================
+Why I can't define a router reconnect delay that is shorter than 5 seconds?
+==========================================================
+
+This is for security reasons in order to avoid users creating a enormous amount of pupils.
+We do expect that it is not realistic to be able to sustain a router reset rate shorter than 5 seconds therefore this is a lower bound for the delay that cannot be bypassed.
+ 
+========================================================== 
+I tried to open another instance of Pupil Commander but it doesn't work!
+==========================================================
+
+For security reasons Pupil Commander doesn't let you open more than a single instance of the application.
+ 
+==========================================================
+Does Pupil Commander give pupils away?
+==========================================================
+
+No. Pupil Commander is 100% free and no pupils are given away.
+ 
+========================================================== 
+I do not understand how Pupil Commander works, what are the different buttons supposed to do and such!
+==========================================================
+
+Just place your mouse on the different buttons of the application and you'll show a popup which contains some related help.
+ 
+========================================================== 
+My IP is changing, but Pupil Commander doesn't create pupils because it says that this IP was already used!
+==========================================================
+
+The tool uses persistent storage for the IPs. This means that if you are using a given IP and making a pupil that didn't give XP on a given server, this IP will be stored in the s3db database.
+Next time you'll be getting this IP the tool will not even try to make a pupil because we do know in advance it won't be a XP pupil.
+Remember that in order to create XP pupils a given IP can be used only twice per server, for two different masters. Otherwise the pupil will not give any experience to the master.
+If you want to reset all IPs from Pupil Commander checks, you can erase the content of the table "ips" (remove the quotes) using a database tool like for example SQLite Administrator (you would have to run the command "DELETE FROM ips").
+ 
+========================================================== 
+What is the "number of threads" in the fight configuration?
+==========================================================
+
+A thread is a running instance of a process. You can think of it as a worker.
+The more threads you have, the more workers trying to get the job done (working in parallel) you have and therefore the faster the task gets completed.
+However, if for example you have a limited available bandwidth then raising the number of threads will not increase the speed because bandwidth will be your bottleneck. For example, if you have too many workers in a small room then the work will be done slower due to workers disturbing each other.
+Therefore you have to find to appropriate balance between the number of threads and your resources (bandwidth, CPU, etc.).
+You can fine tune the number of threads by watching your bandwidth usage while training: when all of your bandwidth is used then it it unnecessary to increase the number of threads.
+
+========================================================== 
+I have a database with pupils on each sever. How can I first train DE pupils?
+==========================================================
+
+There is an option in the fights configuration page to run fights for pupils ordered by server then by level ascendingly. This option is disabled by default.
+That way, if you have a database with a lot of pupils on each server and you know that technical maintenance will be finished first on DE you can start training your database with DE pupils while Technical Maintenance is still runing on COM for example. When DE training is over, you may expect that COM technical maintenance will be over therefore you can train your cOM pupils next.
+
+========================================================== 
+I have a database with pupils at different levels. In what order pupils are trained?
+==========================================================
+
+By default your pupils are trained in ascending order by level (first the lowest level pupils).
+However, there is an option in the fights configuration page in order to train your pupils in reverse descending order by level (first the highest level pupils).
+
+========================================================== 
+I want to clean up a database full of pupils that were erased. Can Pupil Commander do it for me?
+==========================================================
+
+Yes.
+There is an option in the fights configuration in order to automatically delete the pupils that do not exist anymore.
+I you enable this option (by default disabled), then once training is finished Pupil Commander will show a popup screen with the list of all pupils to be erased and asking you for deletion confirmation.
+That way you keep control on what's being deleted.
+This deletion feature can be used as well with the fights being run in descending order by level: this is handy in order to use remaining available page downloads in order to clean up your database.
+Indeed, if you import a lot of new pupils (some of them that do not exist anymore), they all will have level equal to -1.
+Therefore training them in descending order will first train the pupils you know that do exist (level above -1).
+Then if you have remaining page downloads before IP ban it will check for the recently uploaded pupils until IP ban.
+Delete from database the erased pupils, change IP, and restart (with option to skip fights already done enabled).
+That way you can efficiently clean up your database in an iterative way.
+
+========================================================== 
+Why is an opponents list needed at all?
+==========================================================
+
+In order to train your pupils you need to have opponents.
+Each fight that is won gives 2 experience points unless there is more than two levels difference in which case a victory only gives 1 experience point.
+Each pupil can do 3 fights, or 6 fights the day they're created.
+That's the reason why you need 6 opponents at level 0, and 3 opponents at level n-2 where n is the level of your pupil.
+In case you don't have enough opponents at a given level then Pupil Commander will show a warning message during traingin. You'll then have to fill the gaps using the fights configuation.
+ 
+========================================================== 
+It seems there are already some opponents by default in Pupil Commander?
+==========================================================
+
+Yes. In order to make the use of Pupil Commander easier, there is a built-in hard coded short list of opponents for each server.
+In order to shorten the loading time of opponents, please do erase the opponents that are not required, and complete the list with the opponenets you need depending on the level of your pupils.
+ 
+========================================================== 
+So I understood the need for an opponents list, but then how do I use the opponents manager?
+==========================================================
+
+Just add your opponents in the left pane of the opponents manager. The format must be "SERVER;NAME" (remove the quotes), where SERVER is either COM, FR, ES or DE and NAME is the opponent name. You don't need to order your opponents by level or server, just edit your plain text there on the left.
+Ordering is done automatically when you update the opponents list by clicking on the corresponding button.
+Then the left pane of the opponents manager will be updated and reorder all your opponents.
+The right pane (not editable) will show the list of opponents stored in the database with adequate warnings when there aren't enough opponents at a given level on a given server.
+ 
+========================================================== 
+Why do I need to update my opponents from time to time?
+==========================================================
+
+You need to manually update your opponents by clicking on the button 'CHECK YOUR OPPONENTS' in the fights configuration and opponents manager screen in order to update the levels of your opponents.
+Indeed, if the level is not correct you may end up with fights being done that do only give one experience point instead of two.
+You could also lack the required number of opponents in order to run all daily fights of some of your pupils.
+
+========================================================== 
+Training my database of 20'000 pupils only took a few seconds, why?
+==========================================================
+
+Before training, Pupil Commander checks which server(s) are in Brutal Error (BE) or Technical Maintenance (TM). All fights for pupils on servers in BE/TM state will be skipped.
+ 
+========================================================== 
+In what order does Pupil Commander train my pupils?
+==========================================================
+
+Lower level pupils are trained first, irrespectively of the server.
+There is an option in the fights configuration in order to train pupils on a given server order.
+In the latter case, pupils on a given server are still ordered by level.
+
+========================================================== 
+I'm training my pupils then it says that my IP is banned?
+==========================================================
+
+MT implemented a new protection according to which if you download more than a given number of pages (e.g. 1'000) your IP gets banned for one day on a given server.
+In that case, either wait for the next day or change IP.
+
+========================================================== 
+I have a huge database and after my IP is banned PC continues to try to train the pupils which takes a lot of time. Is there a way to peed up the process?
+==========================================================
+
+Yes. In the fights configuration there is an option enabled by default that allows to skip fights on a given server after IP ban.
+This option speeds up a lot the proces because after an IP ban PC will not even try to train the remaining pupils on that server.
+That way it makes IP change process easier: train all your pupils with this option and the option to skip fights already done that are enabled, then once it is finished change your IP, and restart the training of all your pupils, and so on.
+
+========================================================== 
+I have trained many of my pupils, stopped training then relaunching training. Why does it take so long to train the remaining pupils?
+==========================================================
+
+If you stop training then restart, Pupil Commander will first check if there are remaining fights for all pupils that got trained earlier.
+It may therefore take some time until it gets to the pupils that were not trained.
+But you may enable an option in the fights configuration in order to skip these pupils.
+ 
+========================================================== 
+Why don't you include a timestamp in order to easily know which pupils were already trained?
+==========================================================
+
+Pupils get new fights every day around 4 GMT+1 (after daily Technical Maintenance). Granted that Pupil Commander has to be compatible with all time zones of the world and with all training practises, it is not feasible to add a precise training timestamp in the database. Moreover updating a database timestamp may cause many write accesses to the database with subsequent disk accesses and CPU usage. Suggestion is not to abort training and train them all at once.
+However there is an option in the fights and opponents configuration page to add such a feature.
+
+========================================================== 
+What is the option in the fights configuration to skip pupils whose fights were already done?
+==========================================================
+
+If this option is enabled and you stop fights, then restart fights, pupils for which fights were already done will be skipped.
+This allows a significant performance gain because no information will be downloaded for these pupils.
+However, you will need to define in the configuration after how many hours you consider that Pupil Commander should retry to check if the pupil has fights available.
+Moreover, enabling this option could lead to a performance drop while running fights because a timestamp will be updated for each pupil.
+In a large database it may make training slower.
+
+========================================================== 
+What is the option in the fights configuration to define a given number of hours for fights already done?
+==========================================================
+
+When the option to skip pupils for which fights are already done is enabled, Pupil Commander writes a time stamp corresponding to when the last daily available fight was done.
+Then you have to define a given number of hours after which Pupil Commander will retry to check if that pupil has gotten new fights.
+
+For example, the last fight of a pupil was done at 15 UTC, you have specified 4 hours delay.
+You are then restarting fights at 17 UTC: 17-15 = 2 &lt; 4 therefore this pupil will be automatically skipped.
+You are now restarting fights at 21 UTC: 21 - 15 = 6 &gt; 4 therefore Pupil Commander will download the cell of this pupil in order to check if it has fights remaining. If yes, fights will be done and timestamp updated. If no, the timestamp will not be updated at all.
+
+==========================================================
+The tool has created non XP pupils, are they stored in the database?
+==========================================================
+
+No. Only XP pupils will be stored in the database.
+
+==========================================================
+The tool has created non XP pupils and I checked their cell: they didn't have a password! Why?
+==========================================================
+
+Non XP pupils will not be stored and will not be password-protected. That way they'll get automatically deleted by MT after a few days. This helps to keep the count of "useless" pupils as low as possible on MT side in order to avoid overloading their servers.
+ 
+==========================================================
+What is the option 'Stored IP stats' in the 'Tool' menu?
+==========================================================
+ 
+This option anaylsis all the IPs you have used with Pupil Commander when creating pupils.
+It provides an estimate of your total IP pool size and of the number of remaining IPs that can give XP on each server.
+ 
+==========================================================
+How is it possible for Pupil Commander to estimate the IP pool size?
+==========================================================
+ 
+In order to estimate the total number of IPs you have access to, Pupil Commander does the following:
+i) counting all distinct stored IPs: you have 'distinct_ips' distinct IPs.
+ii) counting all distinct stored first three octets of the IPs, i.e. '80.200.188.47' and '80.201.188.47' are distinct while '80.200.188.47' and '80.200.188.247' are not distinct. You have 'distinct_3_ips' such distinct IPs.
+iii) multiplies 'distinct_3_ips' by 255 and stores it in 'all_IPs' in order to get the first extrapolation of number of IPs.
+iv) applies the extrapolation formula to get the number of IPs in the pool size: extrapolation = all_IPs / ( 1 - distinct_3_ips/distinct_ips )
+
+==========================================================
+How is it possible for Pupil Commander to estimate the number of remaining XP IPs?
+==========================================================
+
+For each IP Pupil Commander stores the information whether the pupil was an XP pupil or not. Based on this it calculates a ratio of used IPs on each server, computes the total number of IPs already used on that server, and reuses the estimate of IP pool size explained above in order to estimate the remaining number of free XP IPs.
+i) use the estimate of the IP pool size explained above: 'extrapolation'
+ii) find the number of IPs already used on that server: 'used_ips'
+iii) finds the number of IPs that gave XP on that server 'ip_xp'
+iv) finds the number of IPs that did not give XP on that server 'ip_noxp'
+v) applies the following extrapolation formula for each server: remaining_ips = ( extrapolation - used_ips ) * [ ip_xp / ( ip_xp +ip_noxp ) ]
+ 
+==========================================================
+Where can I find the MyBrute Search Engine in Pupil Commander?
+==========================================================
+ 
+In the 'Tool' menu, entry 'Search Engine' and 'Offline Predictor'.
+
+==========================================================
+Does Pupil Commander contain exactly the same MyBrute Search Engine and the standalone tool?
+==========================================================
+
+No, not exactly.
+The Search Engine that is provided with Pupil Commander selects by default the database of Pupil Commander and not a text file.
+If you want to browse a text file (with the proper format) use the standalone MyBrute Search Engine, or first import it in Pupil Commander.
+
+==========================================================
+What is the Search Engine all about?
+==========================================================
+ 
+The 'Search Engine' allows to analyze a list of pupils as well as the list of all 999'999 IDs of the game at any target level for any combination of specialities/weapons/pets/stat points. Features are:
+- custom target level for any brute spec,
+- user-friendly graphical user interface,
+- filter on any weapon or weapon combination,
+- filter on any speciality or speciality combination,
+- filter on any pet or pet combination,
+- filter on any HP, strength, agility, speed value or combination of values,
+- filter on the minimum total number on pets,
+- filter on the minimum total number of specialities,
+- filter on the minimum total number of weapons,
+- filter on the minimum total number of strength+agility+speed points,
+- very fast and makes use of multiprocessor optimizations: the more cores you have the faster it will be. It takes only about 2 seconds on a Core i7 780 for 100'000 pupils at target level 50. Takes longer if the target level and/or number of pupils is greater,
+- ability to refine searches in order to speed up the searching process,
+- color highlightning and hyperlinks in the output when the search returns 20 or less pupils,
+- browse all existing brutes (IDs 1 to 999'999) in the game in order to find best brutes IDs ever,
+- show a scatter plot of all the brutes in the database.
+
+==========================================================
+What is the Offline Predictor all about?
+==========================================================
+
+The 'Offline Predictor' allows to browse the future of a brute based on his ID. The predictor can also download the ID of a given brute on a given server.
+As the name says, this is a totally offline predictor and doesn't require any internet connection in order to work.
+This predictor is used as well in order to see more information on a given brute when clicking on a brute name in the output of the Search Engine.
+
+==========================================================
+I have plenty of pupils I would like to train with Pupil Commander. How can I do that?
+==========================================================
+
+Open the Pupil Commander Database Manager and prepare your plain text list of pupils according to the format that is indicated in the Database Manager. You need a plain text file with for each row the following information: name;id;master;server;password
+In order to format your list of pupils you can use a spreadsheet tool like Microsoft Excel of OpenOffice.
+
+==========================================================
+But I do not know the ID of the pupils I would like to import. How can I still import the pupils?
+==========================================================
+ 
+You do not need to specify an ID. The ID will be updated in the database whe Pupils do run fights and have gained one level. Just put any value for the ID or leave it blank. You can as well use the MyBrute List Manager if you want to find the IDs.
+
+==========================================================
+I know what are the levels of my pupils. I want to import them as well!
+==========================================================
+
+Pupil Commander will not import the levels on purpose. The level of imported pupils will be -1 by default. This ensures that the ID will be defined by Pupil Commander and will be correct, moreover comes in a handy way in order to exploit the options in the fights configuration page in order to run fights in a given order.
+If you howevwe want to import the levels as well you will have to use SQLiteAdministrator to directly edit the database.
+
+========================================================== 
+I have plenty of pupils in a Brutal Combo database I would like to train with Pupil Commander. How can I do that?
+==========================================================
+
+In order to get the pupil name, server, password and master you will need to to export your database using a database tool like Squirrel, then use Eumigen's Decrypter in order to decrypt the brute names and server.
+Explanations on how to use Squirrel and the Decrypter are given in Eumigen's release topic on the Forum.
+ 
+========================================================== 
+Exporting a Brutal Combo database is so tedious. Can't you include a direct import feature in Pupil Commander?
+==========================================================
+
+No. Brutal Combo is obsolete and such an import feature is an action that has to be performed only once by some users. We do not want to include a feature that will quickly become outdated.
+ 
+========================================================== 
+How do I enable Pupil Commander command line options?
+==========================================================
+
+Pupil Commander has command line feature in order to automatically perform an action upon launch of the application.
+For example, you can automatically start fights with the command line "-fights" (remove the quotes), or you can automatically create pupils with the command line "-create" (remove the quotes).
+In order to enable command line switches you therefore either need the DOS command prompt, or create an appropriate link in the start menu, or use a specific tool.
+Syntax for example is: "PupilCommander.exe -fights" (remove the quotes).
+ 
+========================================================== 
+Does Pupil Commander work on Linux or Mac?
+==========================================================
+
+No. This is a Windows application only that requires the .Net 3.0+ framework.
+ 
+========================================================== 
+Does Pupil Commander need a server to run?
+==========================================================
+
+Yes. For security reasons critical parts of the code are hosted on a remote server and are not in client application.
+ 
+========================================================== 
+I'm a coder and I would like to start a new project. Could you provide some information on the algorithms to generate necessary keys?
+==========================================================
+No. In the interest of the game and of the Community the algorithms remain confidential. We do beleive Pupil Commander provides all required features therefore another similar tool would be redundant.
+ 
+========================================================== 
+I have lots of nice ideas I would like to see in Pupil Commander!
+==========================================================
+
+Please post your questions/feature requests/bug reports in the Pupil Commander release topic on the http:\\mybrute.forumotion.com English Forum (not per PM).
+ 
+ 
+********************************************************** 
+**********************************************************
+2) General FAQ:
+**********************************************************
+**********************************************************
+
+==========================================================
+Why do I have to add a delay for changing IP?
+==========================================================
+
+Usually routers may reconnect quite fast within a few seconds. But this may work only 3 to 4 times in a row. Then there may be a security at the level of the ISP that prevents such frequent resets and you get no connection for a while and a single router reset can cause again no connection for a while. You have to increase your delay until you are able to sustain this reset rate over a long period of time in order to avoid triggering that security process of your ISP.
+
+==========================================================
+And why the hell do I need to change my IP?
+==========================================================
+
+Each IP may be used only twice on the same server (independently of the user).
+Each IP may only be used a single time for a give brute on a given server.
+Therefore you must change IP everytime before creating a new pupil.
+
+==========================================================
+Ok, but how do I create a router reconnect file?
+==========================================================
+
+Read the following topics:
+http://mybrute.forumotion.com/cheats-scripts-f13/before-testing-bots-please-do-the-following-t1675.htm
+http://mybrute.forumotion.com/cheats-scripts-f13/creating-a-reconnectbat-file-t389.htm
+http://mybrute.forumotion.com/cheats-scripts-f13/another-ip-changing-guide-if-you-cant-change-your-ip-read-this-faster-t1124.htm
+
+==========================================================
+Fine, I understood all that and I have dynamic IP but cannot change IP using the wget/ipconfig/curl routes
+==========================================================
+
+You'll have to use Winautomation or Actionaz (Google is your friend) to reset your IP directly from your router configuration page.
+
+==========================================================
+Still, it looks to me everything is correct but I still cannot change IP!
+==========================================================
+
+Your reconnect.bat file was unable to change your IP. Try to manually launch your reconnect.bat file and check if your IP has changed with for example http://www.whatismyip.com
+Or your IPGetter may not be working and you have to change it. For example, you may use one of the following ones or use Google to find other ones and test them using the test icon of this tool on the right of the IP getter URL:
+http://users7.jabry.com/siocip/
+http://siocip.somee.com/siocip.asp
+http://ipcheck.org/
+http://www.ip-number.com/index.asp
+http://www.showmyip.com/
+http://www.lawrencegoetz.com/programs/ipinfo/
+
+==========================================================
+Back then I was getting XP pupils but nowadays my new pupils almost never give XP!
+==========================================================
+
+Most IPs in the IP pool you have access to are already used on this server: your IP pool is depleted.
+
+==========================================================
+My IP pool is depleted and I want new unused IPs!
+==========================================================
+
+Changing router most likely won't change anything, and there is not much that can be done at this point. You may however try:
+i) First you can check on http://fixedorbit.com/ what IP ranges your ISP is using.
+ii) Then write down the IPs you're getting by resetting your router and look if they fall into each of the registered IP ranges.
+iii) If you never get IPs from some of the IP ranges your ISP has registered to, maybe you should then call your ISP: it may be that if you change your internet subscription (e.g. bandwidth) you may access other IP ranges. You may as well ask your ISP how they're splitting their pool of IP (by geographical location, by internet subscription type, etc...).
+iv) Ultimately if you change ISP you are most likely to get another IP pool.</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAEAICAAAAAAAACoCAAAFgAAACgAAAAgAAAAQAAAAAEACAAAAAAAgAQAAAAAAAAAAAAAAAEAAAAA
+        AAD/zP8A/5n/AMyZ/wD/Zv8AzGb/AJlm/wDMM/8AmTP/AGYz/wD/mcwAzJnMAP9mzADMZswAmWbMAGZm
+        zACZM8wAZjPMADMzzABmAMwAMwDMAJlmmQBmM5kAMzOZAAAzmQBmAJkAMwCZADMzZgAAM2YAMwBmAAAA
+        ZgAAMzMAMwAzAAAAMwAAAHcAAABVAAAARAAAACIAAAARAAAiAAAAEQAAREREACIiIgAREREAAAAAAMjI
+        yAD///8AVVVVAERERAAiIiIAERERAAAAAADIyMgAqqqqAIiIiAB3d3cAVVVVAERERAAiIiIAERERAMjI
+        yAAzMzMAADMzAGYAMwAzADMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyERsjHiMe
+        JCUlJysoMjIyMjIyMjIyMjIyMjIyMjIyGhwaHRojICMpJSUrKyAyMjIyMjIyMjIyMjIyMjIyEBkWFh0a
+        Ih8bKiAlJisrKzIyMjIyMjIyMjIyMjIyEBAZFhYcFh0bIykiKSUlJysrMjIyMjIyMjIyMjIyDxAQEBAZ
+        FhYhGh0aICkjJSUrKysyMjIyMjIyMjIyMgUFEAgQEhEYGRoZGiIbJCogKisrIzIyMjIyMjIyMjIDDwQH
+        EBAQEBYWGRshHR8bJCUmJSsaMjIyMjIyMjIyAQEMBQcNEBASERUWHBodGx8jJCUrKx0yMjIyMjIyMgEB
+        AAEMBQcHEBASFhkWIRojHh8qJCcrGjIyMjIyMjIBAQEBAAMNBQcQEBATFRYcHRojHiQqKysaMjIyMjIy
+        MgQCAQEBAAMNBQcQEBAZFhYXHB4iJCUlKx0yMjIyMjIyBwQBAQEBAAsNBAgQEBEYFhwbIh8eJCsrMjIy
+        MjIyMjIQBwUBAQEBAQwNBw8QEhYZGiEcHiogJysyMjIyMjIyMhASBwUCAQEAAQwNBxAQExYZGhsiICol
+        KzIyMjIyMjIyFhAQCAYCAQEBAQ0FBxAQERYcHB4gKiUrMjIyMjIyMjIRFhIVCAcEAQEBAQ0FDxATFhkb
+        HB4kJSsyMjIyMjIyMjIyFhMREAcEAQEBAQ8HEBAWFhwbIiklKzIyMjIyMjIyMjIyMhkQEAcEAgEBCgUP
+        EBIWGh0pIyUnMjIyMjIyMjIyMjIyMhYWEBAEAQEBDAUHEBMWGiIpJCsyMjIyMjIyMjIyMjIyMjIWEhAH
+        AQEBFAcQEBkcGyAqKzIyMjIyMjIyMjIyMjIyMjIWEBAHAQEBFAUSFhYaIiUnMjIyMjIyMjIyMjIyMjIy
+        MjIyFhAHAgEBDw4QGSEpICsyMjIyMjIyMjIyMjIyMjIyMjIyERMHBAECDwgVGiIeKzIyMjIyMjIyMjIy
+        MjIyMjIyMjIyMhYQBAEMDxEZGiQnMjIyMjIyMjIyMjIyMjIyMjIyMjIyMhAQBAENDxAdHycyMjIyMjIy
+        MjIyMjIyMjIyMjIyMjIyMjIQBQENEBkeJTIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIQBwoQECMlMjIy
+        MjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyCAkQGSQyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyEAEW
+        FjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMgQWMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIy
+        MjIyMjIyMjIyMv///////wAP//wAD//wAA//wAAP/wAAD/4AAA/8AAAP+AAAD/AAAA/gAAAP4AAAD+AA
+        AB/gAAAf4AAAH+AAAB/gAAAf+AAAH/4AAB//AAAf/8AAH//gAB//+AAf//wAH///AB///4Af///gH///
+        8B////wf///+H////5//////
+</value>
+  </data>
+</root>

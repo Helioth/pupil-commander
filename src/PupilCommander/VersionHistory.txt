@@ -1,0 +1,207 @@
+﻿1.3.0 (2026.12.27)
+- IMPROVEMENT: the source code was reorganised after the end of the game. The windows, the results and the database stay the same.
+- IMPROVEMENT: .NET Framework 4.8 replaces 2.0, SQLite was updated, and Visual Basic PowerPacks is no longer needed.
+- IMPROVEMENT: an import file is now checked entirely before anything is written in the database.
+- BUG: names and passwords with an apostrophe caused database errors.
+- BUG: a network failure after the login could be taken for a missing pupil.
+- BUG: the scheduler compared the hours and the minutes separately.
+- BUG: the number of threads was ignored when it was lower than the number of processors.
+- BUG: crossing out the second or the third dog had no effect in the Search Engine.
+- BUG: the Offline Predictor could show the wrong level after a second click in the results of the Search Engine.
+- BUG: a wrong line in the opponents list crashed the fights configuration.
+- BUG: the Brute Manager could show a wrong rank.
+- BUG: many smaller bug fixes. The complete list is in Documentation/Changelog.md.
+
+1.2.11 (2013.01.13)
+- IMPROVEMENT: updated the list of hosts and the startup code in order to make startup errors less likely. 
+
+1.2.10 (2012.04.21)
+- BUG: pupils with invalid character in their name and should not crash PC anymore: when running fights invalid characters in pupil names are automatically corrected.
+- BUG: PC was crashing when manually adding to the database pupils with special characters in their name or in the name of their master.
+- IMPROVEMENT: database import process automatically corrects special characters in pupil and master names.
+- IMPROVEMENT: improved and faster correction routine of invalid pupil and master names (using regular expressions) which avoid PC crashes.
+- IMPROVEMENT: improved layout of the fights configuration page.
+- IMPROVEMENT: minor change to the about screen.
+- FEATURE: scheduler to pause pupil creation at certain times of the day (requires an automatic change of database structure).
+
+1.2.9 (2012.03.08)
+- BUG: on large databases PC was sometimes erratically crashing just after starting fights (thanks to spagg68).
+- BUG: incorect fight timestamps could be stored in the database while running fights.
+- BUG: splash screen would not close if running Pupil Commander with command line arguments.
+
+1.2.8 (2012.02.26)
+- BUG: startup splash screen closing too early on fast computers fixed.
+- IMPROVEMENT: added a more explicit message in English, French, German and Spanish for the deletion confirmation of pupils in the database manager.
+
+1.2.7 (2012.02.25)
+- BUG: pupilling/training after clicking on the 'STOP' boutton could raise a whole bunch of strange issues due to the use of Thread.Abort. Fail-safe thread stopping was now implemented.
+- BUG: some layout isues in the Brute Manager were fixed.
+
+1.2.6 (2012.01.28)
+- BUG: general startup stability improvements.
+- BUG: in some cases the update of master would fail when there is no master.
+- BUG: the Brute Manager reported incorrect information for tournament status in some specific circumstances.
+- BUG: the Brute Manager would sometimes report a password as correct even if it is an incorrect password.
+- IMPROVEMENT: upgraded SQLite from version 1.0.74 to statically-linked version 1.0.77 (should enhance compatibility).
+- IMPROVEMENT: more precise extrapolation algorithm for the number of remaining IPs.
+- IMPROVEMENT: the stored IP stats are now showing the unused ratio of XP IPs based on the estimate of the pool size and the number of used IPs, and not based on the ratio of used IPs that were stored.
+- FEATURE: added a direct link to the Brute Manager for each master to pupil on the main screen.
+- FEATURE: feature to force exit fights if no pupil was trained after 15 seconds is now optional in the fights configuration (enabled by default).
+- FEATURE: new grouping and sorting features for the database manager.
+
+1.2.5 (2011.12.30)
+- BUG: in some cases getting the master name in order to manually add a new existing pupil to the database would crash.
+- BUG: the IP getter could crash if the URL provided didn't start with 'http://'.
+- BUG: IPBan was not detected while trying to create a single custom brute.
+- BUG: in some cases training loop was stuck with all pupils trained except one or two. Now PC will get stuck at most 15 seconds.
+- BUG: a few bugs in the graphics manager were corrected.
+- IMPROVEMENT: in case pupils do have wrong masters specified in the database, they will be corrected upon running fights.
+- IMPROVEMENT: it is not required anymore to import master names. Only required informaion is: pupil name, server and password (if any).
+- IMPROVEMENT: too many error messages were skipped in the main log window. Improved the display routine in order to miss fewer messages.
+- FEATURE: new brute manager tool (from the "Tool" menu).
+
+1.2.4 (2011.12.11)
+- BUG: some brute graphic codes could not be downloaded.
+- BUG: startup stability improvement and less prone to startup crashes and antivirus complaining.
+
+1.2.3 (2011.11.26)
+- BUG: shouldn't crash anymore if all servers are in BE/TM/IP ban state.
+- BUG: routine to check for BE/TM/IP ban should be a bit more robust and be less prone to partially working internet connections.
+
+1.2.2 (2011.11.06)
+- IMPROVEMENT: in order to speed up, confirmation is required when more than 50'000 entries are returned in the database manager.
+- BUG: several minor bug fixes.
+
+1.2.1 (2011.10.16)
+- BUG: hotfix release for version 1.2.0.
+
+1.2.0 (2011.10.16)
+- FEATURE: the MyBrute Search Engine is now included into Pupil Commander (from the 'Tool' menu).
+- FEATURE: option to train pupils while creating pupils (create -> train & skip IP ban / already trained pupils -> change ip -> create -> ...). That way you can clean up your database from all non existing pupils.
+- IMPROVEMENT: option in order to hide confirmation screen before pupil deletion (auto-delete from database the pupils that were erased).
+- IMPROVEMENT: if a dummy IP resetter file doesn't exist it will be created at application startup therefore installation package doesn't include a bat file anymore.
+- IMPROVEMENT: improved IP pool size estimate due to an extrapolation rather than pure counting.
+- FEATURE: estimate of remaining XP IPs for each server based on persistent storage.
+- BUG: decreased the maximum number of threads to 14 in order to improve stability of fights.
+- BUG: IPs for XP pupils were not stored in database for persistent storage.
+- BUG: several minor bug fixes.
+
+1.1.5 (2011.10.07)
+- FEATURE: option to automatically erase from database the pupils that do not exist (with confirmation screen).
+- FEATURE: option to train pupils sorted by level in descending order (by default they are in ascending order).
+- IMPROVEMENT: if the delay is too short a specific warning message appears in the log window while PC tries to connect.
+- IMPROVEMENT: more stable and efficient routine to check when your connection has come back.
+- IMPROVEMENT: if option to skip fights is enabled then PC will not try again to train pupils that do not exist on a given server as well as those with wrong password.
+- BUG: pupils with wrong password were previously reported as non existing pupils.
+- BUG: removed dead link for Ajdija graphic generator.
+- BUG: general stability improvement for HTTP requests.
+- BUG: corrected unhandled exception (tr3) when starting fights after an IP ban (server proxy bug).
+- BUG: several minor bug fixes.
+
+1.1.4 (2011.10.01)
+- FEATURE: estimate your IP pool size from the stored IPs (menu 'Tool' -> 'Stored IP stats').
+- IMPROVEMENT: increased the refresh rate (potentially more error messages shown) of the output log window while running fights.
+- FEATURE: changed warning screen for fights, and ability not to show again the warning (stored in the database).
+- FEATURE: option switched on by default to skip remaining fights on a given server if your IP was banned on that server.
+- IMPROVEMENT: the log window now indicates if your IP was banned or if the server is in BE/TM.
+- BUG: should not crash anymore while running fights.
+- BUG: some incorrect messages in the log window for fights were fixed.
+- BUG: several minor bug fixes.
+
+1.1.3 (2011.09.22)
+- IMPROVEMENT: Removed the need to check opponents before running fights.
+- BUG: non XP unique pupil was not password protected.
+- BUG: fixed 'DBnull' error when training.
+
+1.1.2 (2011.09.11)
+- FEATURE: fights can be ordered by server first (custom order, useful for TM that lasts longer on certain servers).
+- BUG: char-only names and numeric-only names were inverted.
+- BUG: fixed error code 417 at startup (bug fix to be confirmed).
+- BUG: fixed crash when there was a pupil to train with level > highest level of opponents on that server.
+- BUG: added quite a few error handlers in order to better diagnose reported bugs.
+
+1.1.1 (2011.09.10)
+- BUG: hotfix for XP pupils reported as non XP pupils.
+
+1.1.0 (2011.09.10)
+- IMPROVEMENT: changed layout of update notification window (credits go to JeqSk8).
+- IMPROVEMENT: if the version is outdated you can still use the tool but fights and pupil creation will be disabled.
+- IMPROVEMENT: puts way less load on MT servers for fights and pupil creation.
+- IMPROVEMENT: significant speed increase for fights.
+- FEATURE: shows the training speed (number of pupils per second).
+- FEATURE: fights can be paused.
+- FEATURE: option to skip pupils who already did their daily fights (in fights configuration and opponents manager).
+- BUG: several minor bug fixes.
+
+1.0.3 (2011.08.31)
+- BUG: Hotfix release for the pages not being downloaded properly (false BE/TM warnings, IP getter not working, etc).
+
+1.0.2 (2011.08.30)
+- FEATURE: warning if there is a new release available.
+- BUG: main form could open minimized.
+- IMPROVEMENT: less data downloaded from the remote server.
+- BUG: rewrote some parts in order to handle excessive pupil creation delay after router reset.
+
+1.0.1 (2011.08.29)
+- IMPROVEMENT: minor GUI changes.
+- IMPROVEMENT: changed splash screen (credits go to Blakallam17).
+- FEATURE: checks for unsaved configuration changes before closing the application.
+- BUG: fixed excessive pupil creation delay after router reset.
+- BUG: added a few error handlers and internal code optimizations.
+- BUG: fixed incorrect mass import of pupils where the level was left blank.
+- BUG: fixed processes that were staying in memory after Pupil Commander was closing.
+
+1.0.0 (2011.08.28)
+- First public release.
+
+0.9.6 (Release Candidate 1) (2011.08.28)
+- IMPROVEMENT: key algorithms hosted on a server instead of the client application.
+- BUG: some processes remained in memory after closing the application.
+- FEATURE: command line switches -fights and -create in order to automatically start fights or pupil creation upon start of the application.
+- BUG: it was possible to create pupils while running fights.
+- FEATURE: create a unique custom pupil (GFX, name, master, password, server).
+- FEATURE: persistent storage of used IPs in the database so that over time only XP pupils will be created (deleting the database will erase stored IPs).
+- FEATURE: statistics on stored IPs (from the "Tool" menu)
+- IMPROVEMENT: added brute urls in the database summary overview.
+- BUG: some minor bugs fixed.
+- FEATURE: added a splash screen.
+- FEATURE: ability to train pupils only on selected server(s).
+- IMPROVEMENT: speed increase for the database manager.
+- BUG: the export feature of the database manager was exporting all pupils and not only the ones that were selected.
+
+0.9.5 (2011.08.20): this is the last release with all algorithms in the client application
+- IMPROVEMENT: messages in the log window for fights were made more comprehensive.
+- BUG: lower/upper case correction for names, master, server.
+- IMPROVEMENT: export format was made compatible with import format so that manual changes using a text editor are made easier.
+- FEATURE: sort by level in the database manager.
+- FEATURE: add/remove a unique pupil from the database manager.
+
+0.9.4 (2011.08.18)
+- BUG: clicking on the 'STOP' button wasn't stopping all threads running in the background.
+- BUG: crash on storing XP pupils.
+
+0.9.3 (2011.08.18)
+- BUG: crash when fights were launched just after new pupils were imported.
+- BUG: lots of small bugs exterminated.
+- FEATURE: if you don't have enough opponents at level n-2 for a brute at level n, the tool looks for opponents at level n-1 then n.
+- FEATURE: lower level pupils are trained first.
+
+0.9.2 (2011.08.17)
+- IMPROVEMENT: more explicit messages in log window.
+- IMPROVEMENT: threadpooling in order to increase performance of opponents download.
+- IMPROVEMENT: multithreaded fights using threadpooling.
+
+0.9.1 (2011.08.15)
+- FEATURE: can do the fights of your pupils (single threaded)
+- FEATURE: opponents checker (multi threaded) + opponents manager + embedded opponents list.
+- FEATURE: import a plain text database.
+- BUG: Removed bug with plain text database export.
+- IMPROVEMENT: Slight modifications of the pronounceable names generator.
+- IMPROVEMENT: Minor changes to the main menu.
+- BUG: 64 bit OS support.
+
+0.9.0 (2011.08.10)
+- First beta version.
+
+0.0.1 (2011.08.01)
+- First alpha version.

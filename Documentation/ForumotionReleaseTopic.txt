@@ -1,0 +1,96 @@
+http://mybrute.forumotion.com/t12810-release-pupil-commander#174842
+
+
+
+
+
+
+
+
+[center][url=http://mybrute.forumotion.com/t12810-release-pupil-commander#174842][img]http://i48.servimg.com/u/f48/14/68/17/02/logo210.jpg[/img][/url]
+
+[color=cyan][size=18][b]Version 1.2.6[/center][/color][/b][/size]
+[center][img(284px,60px)]http://i48.servimg.com/u/f48/14/68/17/02/f210.jpg[/img][color=black].........[/color][url=http://ifile.it/z98a4iy/PupilCommander.zip][img(125px,120px)]http://i68.servimg.com/u/f68/14/68/17/02/downlo10.png[/img][/url][color=black].........[/color][img(284px,60px)]http://i48.servimg.com/u/f48/14/68/17/02/f310.jpg[/img]
+
+
+
+
+[img(35px,30px)]http://i48.servimg.com/u/f48/14/68/17/02/explod10.gif[/img][color=cyan][size=18][b]Features[/b][/size][/color][img(35px,30px)]http://i48.servimg.com/u/f48/14/68/17/02/explod10.gif[/img][/center]
+[list][*]100% non browser based pupilling & training bot working on all servers: create up to 8 XP pupils per IP.
+[*]No pupils given away (and we will [u]NEVER[/u] change this!).
+[*]Trains faster than BC.
+[*]Full control over pupil graphics and names (e.g. black brutes).
+[*]Includes a database manager in order to have full control over the XP pupils you have created (import, export, delete, etc).
+[*]Includes a built-in opponents list, and an opponents list manager and checker.
+[*]Database format is unencrypted SQLite, therefore any complicated database operation (that cannot be done with the built-in Database Manager) can be done using [url=http://sqliteadmin.orbmu2k.de/]SQLite Administrator[/url] or the [url=https://addons.mozilla.org/de/firefox/addon/sqlite-manager/]SQLite Manager Firefox Addon[/url] for example.
+[*]Includes command line switches -create and -fights in order to automatically start pupil creation or fights when the application starts. For example: "PupilCommander.exe -fights" will open the Pupil Commander and automatically launch fights.
+[*]You can run fights only for pupils on selected servers.
+[*]You can order fights by server then by level.
+[*]You can skip pupils for which the daily fights were already done.
+[*]You can skip fights after your IP got banned by MT for one day (faster training).
+[*]Persistent storage for already used IPs: in the long term the bot will create only XP pupils and no more non XP pupils.
+[*]Estimate the size of IP IP pool size and the number of remaining XP IPs on each server based on IP persistent storage information.
+[*]Search Engine feature: you can analyze your database of pupils as well as the list of all 999'999 IDs of the game at any target level level for any combination of specialties/weapons/pets/stat points.
+[*]Search Engine feature: you can browse the future of brutes offline and show a scatter plot of your database at any target level.
+[*]Brute Manager: retrieve all key information on the brute including tournament history, change passwords, register in tournaments and finally add brutes to the database.
+[*]Sensitive algorithms are stored on a remote server and loaded at application startup. No information is then exchanged between the server and Pupil Commander which means no wasted bandwidth.
+[*]The full user manual is included in the Pupil Commander archive.
+[*]"[u]Motion Twin friendly[/u]": puts minimal stress on MT servers, non XP pupils are not password protected and therefore will automatically be erased by MT, IP persistent storage avoids creation of non XP pupils in the long run, hard-coded minimal delay of 5 seconds between two router reconnects, cannot run multiple instances of PC, HTTP connections are reused, no more HTTP requests to MT servers after an IP was banned by MT for one day or if fights are restarted.
+[/list][center][flash(600,494)]http://youtube.com/v/ycFYpzEDAQ8[/flash][/center]
+
+How to update: just overwrite your .exe file with the new one.
+
+Many thanks to niall0s, without his contribution this tool wouldn't be released. As such, he's now been promoted to VIP :cheers:
+Many thanks also to Subman(R) for beta testing.
+
+[list][color=red][b][u]WARNING 1[/u][/b][/color]
+There's no guarantee at all MT will not enable again deletion of your pupils when training!
+
+[color=red][b][u]WARNING 2[/u][/b][/color]
+We've seen how easy it is for MT to disable any bot, therefore there's no guarantee on how long PC will be tolerated by MT! We've put some explicit user agent HTTP header in PC in order for MT to clearly identify the server load due to PC.
+
+[color=red][b][u]WARNING 3[/u][/b][/color]
+Limitation of about 1'000 page downloads (which corresponds to running the 3 daily fights for about 200 pupils) per server before IP ban stays valid! Therefore train your pupils with care, especially if you have a static IP !
+
+[color=red][b][u]WARNING 4[/u][/b][/color]
+In case we see that MT makes again a move towards a better security / change of training procedure / inclusion of new keys this will be the clear sign that MT doesn't want PC to be released at all and we'll have to put it definitely offline.[/list]
+
+[center][img(35px,30px)]http://i48.servimg.com/u/f48/14/68/17/02/explod10.gif[/img][color=cyan][size=18][b]Quick tutorial[/b][/size][/color][img(35px,30px)]http://i48.servimg.com/u/f48/14/68/17/02/explod10.gif[/img][/center]
+The full user manual is included in the archive. However you can find below the explanation on how to quickly set-up Pupil Commander:
+[list=1][*]Open the tool
+[*]First time you open the tool a few *.dll files will be extracted to the directory of the application. The database file is the *s3db file, and the IP resetter file you will have to configure is the *.bat file (look [url=http://mybrute.forumotion.com/t1675-before-testing-bots-please-do-the-following]here[/url] then [url=http://mybrute.forumotion.com/t389-creating-a-reconnectbat-file]here[/url]).
+[*]Define the required parameters on the left part of the user interface, especially the IP resetter
+[spoiler][img]http://i48.servimg.com/u/f48/14/68/17/02/a10.png[/img][/spoiler]
+[*]In case you need some help, you can click on the blue exclamation sign on the right of the parameter for the delay.
+[*]Click on "CREATE" in order to start pupil creation, or "FIGHTS" in order to run fights.
+[*]You can manage (remove, filter, export) your database of pupils by clicking on the "DATABASE MANAGER" button (in the database manager, don't forget to click on the top buttons in order to enable the corresponding filtering criteria).
+[spoiler][img]http://i48.servimg.com/u/f48/14/68/17/02/aaa210.png[/img][/spoiler]
+[*]You can explore the future of your brutes from the menu "Tool" -> "Search Engine" or "Tool" -> "Offline predictor".
+[/list]
+More information can be found in the FAQ in the tool itself under "MyBrute Help" -> "Pupil Commander FAQ".
+A few more screenshots of the tool:
+[spoiler]
+Graphic and names configuration:
+
+[img]http://i48.servimg.com/u/f48/14/68/17/02/aaa311.png[/img]
+
+Opponents manager:
+
+[img]http://i48.servimg.com/u/f48/14/68/17/02/aaa410.png[/img]
+
+Create a unique brute + add/remove unique pupils from the database
+
+[img]http://i48.servimg.com/u/f48/14/68/17/02/aaa510.png[/img]
+
+Brute Manager:
+
+[img]http://i48.servimg.com/u/f48/14/68/17/02/bm10.png[/img]
+[/spoiler]
+In case you think your database is corrupt, you can always try to recover your data using SQLiteAdministrator in order to export your table pupils (execute the SQL query "select * from pupils" - without quotes) to a plain text file, erase your DB (delete the s3db file in PC directory), reopen PC and import the plain text file. 
+
+[center][img(35px,30px)]http://i48.servimg.com/u/f48/14/68/17/02/explod10.gif[/img][color=cyan][size=18][b]Requirements[/b][/size][/color][img(35px,30px)]http://i48.servimg.com/u/f48/14/68/17/02/explod10.gif[/img][/center]
+[list][*]Works under Microsoft Windows only (XP/Vista/7, 32/64 bits). Versions prior to XP SP2 need the .NET 3.5+ framework (can be freely [url=http://www.microsoft.com/downloads/details.aspx?FamilyID=333325FD-AE52-4E35-B531-508D977D32A6&displaylang=en]downloaded[/url]).
+[*]You need write access to the directory from where you are running the executable. Indeed first time you run the tool it will create necessary DLL and database file (*.s3db file) in the same directory. [color=cyan]Therefore don't open the tool from WinZip, first save it on your disk![/color][/list]
+
+[center][img(35px,30px)]http://i48.servimg.com/u/f48/14/68/17/02/explod10.gif[/img][color=cyan][size=18][b]Version history[/b][/size][/color][img(35px,30px)]http://i48.servimg.com/u/f48/14/68/17/02/explod10.gif[/img][/center]
+Look in the tool in the menu "Tool" -> "Version history".
