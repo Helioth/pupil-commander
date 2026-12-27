@@ -20,13 +20,11 @@ The source code of the second column is complete and is kept as a record of how 
 
 ## Getting started
 
-There is no ready-made program to download here: [build it](Documentation/Building.md) first. On Windows:
+1. Download `PupilCommander-1.3.0.zip` from the [latest release](https://github.com/Helioth/pupil-commander/releases/latest).
+2. Extract the whole folder somewhere you may write, for example in your documents. The program creates its database beside itself.
+3. Start `PupilCommander.exe`. It needs Windows with .NET Framework 4.8, which Windows 10 (since May 2019) and Windows 11 already have.
 
-```
-dotnet build -c Release PupilCommander.sln
-```
-
-Then start `src\PupilCommander\bin\Release\net48\PupilCommander.exe`, from a folder where it may write: it creates its database beside itself.
+The program is not signed, so Windows may show a warning at the first start. You can also [build it yourself](Documentation/Building.md).
 
 To see it at work without the game, open **Tool > Offline predictor**, type a number between 1 and 999999 in the field *ID* and change the target level.
 

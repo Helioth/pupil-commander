@@ -22,7 +22,7 @@ It uses Windows Forms and .NET Framework 4.8. It starts under Wine with Wine Mon
 ## The program
 
 **Which files does it need?**
-Everything that the build puts in its output folder, including the folders `x86` and `x64`. The program adds its database and an empty IP resetter at the first start.
+Everything in the folder of the downloaded ZIP file, including the folders `x86` and `x64`. The program adds its database and an empty IP resetter at the first start.
 
 **Why can I not open two copies?**
 On purpose: it prevented the mass creation of pupils.

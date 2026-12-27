@@ -25,7 +25,7 @@ Open `PupilCommander.sln` and build the *Release* configuration.
 
 ## Running it
 
-Windows 10 and 11 already contain .NET Framework 4.8 or 4.8.1. On an older Windows, install it first.
+Windows 10 (since May 2019) and Windows 11 already contain .NET Framework 4.8 or 4.8.1. On an older Windows, install it first.
 
 On Linux, the program starts under Wine with Wine Mono. The text of some buttons is not drawn there.
 
@@ -42,3 +42,4 @@ On Linux, the program starts under Wine with Wine Mono. The text of some buttons
 
 1. Change `<Version>` in `src/PupilCommander/PupilCommander.vbproj`. It is the only place where the number is written.
 2. Add the changes at the top of `src/PupilCommander/VersionHistory.txt`, which the program shows in **Tool > Version history**.
+3. Build with `-p:DebugType=none`, so that the program does not contain the paths of your computer. Put the output folder in a ZIP file with the licence and the credits.

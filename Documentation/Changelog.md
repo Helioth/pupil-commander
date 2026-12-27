@@ -12,7 +12,7 @@ The source code was reorganised after the game had closed. The windows, the data
 
 - .NET Framework 4.8 replaces 2.0.
 - System.Data.SQLite 1.0.119 replaces 1.0.77. The libraries are now files beside the program instead of being extracted at the first start.
-- Microsoft Visual Basic PowerPacks is no longer needed.
+- Microsoft Visual Basic PowerPacks is no longer needed. It only drew rectangles: the bars of points of the offline predictor and the border of the *About* window. The program now draws them itself.
 
 ### Bugs fixed: creation and training
 
