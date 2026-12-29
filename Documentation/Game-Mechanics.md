@@ -59,11 +59,13 @@ Three of the pets are dogs. A brute can have one, two or three of them, and also
 
 The name of a brute was the first part of its web address. The program turns any name into that form:
 
-- spaces become hyphens, and repeated dots or hyphens become one,
-- the other characters are removed, except letters, digits, dots, hyphens and `^`,
+- spaces become hyphens,
+- the other characters are removed, except letters, digits, dots and hyphens,
+- repeated dots or hyphens become one,
 - a dot at the start or at the end becomes a hyphen,
-- a name longer than 16 characters is cut at its first hyphen,
 - everything is written in lower case.
+
+The longest names of the game seem to have had 16 characters: none of the 641 built-in opponents has more. The name generator stays within this length. A longer name that you type or import is kept whole.
 
 The game did not always distinguish two names with the same first characters. For this reason a prefix has at most 5 characters.
 
@@ -104,7 +106,7 @@ A server stopped answering an address after about 1,000 pages in one day.
 **Stored IP stats** guesses how many addresses your provider can give, from the ones already seen:
 
 1. Count the different addresses, *A*, and the different networks (the first three numbers of the addresses), *N*.
-2. The size of the pool is N × 255 / (1 - (N - 1) / A). When almost every address brings a new network, many networks are still unknown and the estimate grows.
+2. The size of the pool is N × 255 / (1 - N / A). When almost every address brings a new network, many networks are still unknown and the estimate grows. When every address has its own network, the formula has no result: the program then uses (A - 1) / A in place of N / A.
 
 For each server where at least one pupil gave experience:
 
@@ -116,6 +118,8 @@ For each server where at least one pupil gave experience:
 A pupil fought opponents two levels below its own: they were easier to beat and still gave 2 points. When there were not enough of them, the program took the next level, then the level of the pupil itself. Without any opponent, the pupil did not fight.
 
 The program chose 6 opponents for the pupils up to level 2 and 3 for the others, once for the whole training: all the pupils of the same level and server fought the same opponents.
+
+The pupils of levels 0, 1 and 2 all look for their opponents at level 0. This is why the opponents window asks for 6 opponents at level 0 and for 3 at each other level.
 
 ## Tournaments
 

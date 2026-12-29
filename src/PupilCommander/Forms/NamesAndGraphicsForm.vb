@@ -21,6 +21,9 @@ Public Class NamesAndGraphicsForm
         HighlightUnderMouse(AddCode, SharedImages.Add)
         HighlightUnderMouse(RemoveCode, SharedImages.Remove)
         OpenLinksOutside(CodeHelp)
+        PrefixText.MaxLength = NameOptions.MaximumPrefixLength
+        NumberMinimum.MaxLength = NameOptions.MaximumNumberLength
+        NumberMaximum.MaxLength = NameOptions.MaximumNumberLength
         ShowSettings()
         ShowExample()
         isAdjusting = False
@@ -183,7 +186,7 @@ Public Class NamesAndGraphicsForm
 
     ''' <summary>Shows one of the pictures of the dice; the first one is the picture at rest.</summary>
     Private Sub ThrowDice() Handles DrawName.MouseEnter
-        DrawName.Image = DiceImages.Images(RandomNumbers.Between(1, DiceImages.Images.Count))
+        DrawName.Image = DiceImages.Images(RandomNumbers.Between(1, DiceImages.Images.Count - 1))
     End Sub
 
     Private Sub DrawName_MouseLeave(sender As Object, e As EventArgs) Handles DrawName.MouseLeave

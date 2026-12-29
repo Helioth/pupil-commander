@@ -24,6 +24,8 @@ Pupil Commander is a Windows Forms program in Visual Basic, for .NET Framework 4
 | What the program reads in a page of the game | `Core/CellPage.vb` and `Core/Tournament.vb` |
 | The requests to the game | `Network/GameHttp.vb` |
 | The keys of the game | `Core/SecurityKeys.vb` |
+| The names of the brutes and of the new pupils | `Core/BruteName.vb` and `Core/NameGenerator.vb` |
+| The number of opponents that the pupils need | `Core/OpponentRules.vb` |
 | The search among the brutes | `Work/BruteForecast.vb` and `Work/SearchCriteria.vb` |
 | The tables of the database | `Data/DatabaseSchema.vb` and [Database](Database.md) |
 
@@ -70,13 +72,14 @@ These look like mistakes. They were already in version 1.2.11 and are kept, so t
 
 | Behaviour | Where |
 | --- | --- |
-| The upper limit of a random number is never drawn. The names therefore always start with a consonant, the largest number never appears, and the last ticked graphic code is never used unless it is alone. | `RandomNumbers`, `NameGenerator`, `GraphicCode` |
-| Empty syllables are part of the lists of the name generator. | `NameGenerator` |
-| The character `^` is accepted in names. | `BruteName` |
-| A pupil whose name is longer than 16 characters is stored under the part before its first hyphen: `sioc-laorkeofeauv` becomes `sioc`. The usual settings of the name generator can produce such names. | `BruteName`, `PupilStore` |
 | The digest exchanges two of its values at the end of each block. The game did the same. | `SecurityKeys` |
-| Six opponents are chosen up to level 2, but the opponents window asks for three from level 1. | `OpponentStore`, `OpponentsPage` |
-| The report on the IP addresses does not count the first network, and counts one used address too few. | `IpStore` |
 | In the predictor, the levels wrap around at 9999. | `OfflinePredictorForm` |
 | In the *About* window, the drag of the balls uses the horizontal speed for both directions, and the nearest cubes are drawn first. | `BouncingBalls`, `SpinningCubes` |
-| "Finished creation of the unique pupil" appears even if the master could not be read. | `PupilCreator` |
+
+Version 1.3.1 corrected the other ones: see the [changelog](Changelog.md).
+
+## Easy to mistake for a bug
+
+- `OpponentRules` gives six opponents to the pupils up to level 2, while the opponents window asks for six opponents at level 0 and three at each other level. Both say the same thing: a pupil fights two levels below its own, so the pupils of levels 0, 1 and 2 all take their opponents at level 0.
+- `SecurityKeys.NewRandomKey` draws the characters 55 to 116 only. These are the 62 characters that the game used.
+- `RandomNumbers.Between` can draw both of its limits. The index of the last item of a list is therefore its number of items minus 1.

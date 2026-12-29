@@ -1,6 +1,38 @@
 # Changelog
 
-This page describes version 1.3.0. The history of the older versions, back to the first one in August 2011, is in [`VersionHistory.txt`](../src/PupilCommander/VersionHistory.txt). The program shows it in **Tool > Version history**.
+This page describes versions 1.3.0 and 1.3.1. The history of the older versions, back to the first one in August 2011, is in [`VersionHistory.txt`](../src/PupilCommander/VersionHistory.txt). The program shows it in **Tool > Version history**.
+
+## 1.3.1 (29 December 2026)
+
+This version corrects mistakes that version 1.3.0 had kept from version 1.2.11.
+
+**How it was checked.** Each correction was compared with version 1.3.0 under Wine, in the windows and on the local imitation of the game. This version has not been tried on a real Windows computer.
+
+### Names and graphics
+
+- The highest value of a random choice was never drawn. The last ticked graphic code is now used, the number at the end and the number of syllables reach their maximum, and *z* and *9* appear in the random sequences. Random graphics now also give women, detailed clothes, T-shirts and the other shape of shorts.
+- Half of the pronounceable names now start with a vowel. Before, this only happened after an empty syllable.
+- The name generator could draw an empty syllable, and even invent a name with nothing after the prefix.
+- The names invented by the program have at most 16 characters. With the usual settings, about 5 % of them were longer.
+- A pupil with a name longer than 16 characters was stored under the part before its first hyphen: `sioc-laorkeofeauv` became `sioc`. A name is no longer cut, neither for a pupil nor for a master or an opponent. The pupils already stored under a cut name are not corrected, because the rest of their name is lost.
+- The character `^` was accepted in names. It is now removed. The training corrects the names already stored, as it does for the other characters.
+- Removing a character could leave two hyphens or two dots in a row. They now become one.
+- The prefix is limited to 5 characters again. Version 1.3.0 had lost this limit.
+- The limits of the number at the end have at most 9 digits. A number that was too large became 0.
+
+### Opponents
+
+- When a server had brutes of an unknown level but none at level 0, the opponents window asked for 3 opponents at level 0. It now asks for 6.
+- The window and the choice of the opponents now use the same rule, written in one place. The numbers themselves were right: see [Opponents](Game-Mechanics.md#opponents).
+
+### IP addresses
+
+- The report counted one network too few, and one used address too few for each server. The estimates change a little.
+- The report showed an infinite ratio when the only stored address was unknown, after the creation of a unique pupil.
+
+### Unique pupil
+
+- "Finished creation of the unique pupil" appeared even if the master could not be read. The log now says that the pupil was not created.
 
 ## 1.3.0 (27 December 2026)
 

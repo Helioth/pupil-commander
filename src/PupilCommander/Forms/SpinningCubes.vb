@@ -44,10 +44,10 @@ Friend Class SpinningCubes
     Public Sub New()
         For index As Integer = 1 To CubeCount
             cubes.Add(New Cube With {
-                .AngleSpeed = RandomNumbers.Between(1, 6),
-                .PhaseX = RandomNumbers.Between(0, 180), .PhaseY = RandomNumbers.Between(0, 180), .PhaseZ = RandomNumbers.Between(0, 180),
-                .PhaseSpeedX = RandomNumbers.Between(1, 3), .PhaseSpeedY = RandomNumbers.Between(1, 3), .PhaseSpeedZ = RandomNumbers.Between(1, 3),
-                .RangeX = RandomNumbers.Between(10, 80), .RangeY = RandomNumbers.Between(10, 120), .RangeZ = RandomNumbers.Between(20, 25)
+                .AngleSpeed = RandomNumbers.Between(1, 5),
+                .PhaseX = RandomNumbers.Between(0, 179), .PhaseY = RandomNumbers.Between(0, 179), .PhaseZ = RandomNumbers.Between(0, 179),
+                .PhaseSpeedX = RandomNumbers.Between(1, 2), .PhaseSpeedY = RandomNumbers.Between(1, 2), .PhaseSpeedZ = RandomNumbers.Between(1, 2),
+                .RangeX = RandomNumbers.Between(10, 79), .RangeY = RandomNumbers.Between(10, 119), .RangeZ = RandomNumbers.Between(20, 24)
             })
         Next
     End Sub
@@ -73,8 +73,8 @@ Friend Class SpinningCubes
         cube.PhaseY += 2 * cube.PhaseSpeedY
         cube.PhaseZ += 2 * cube.PhaseSpeedZ
         ' The cubes tremble a little.
-        cube.X = cube.RangeX * Math.Sin((cube.PhaseX + RandomNumbers.Between(-1, 1)) * Radian)
-        cube.Y = cube.RangeY * Math.Cos((cube.PhaseY + RandomNumbers.Between(-1, 2)) * Radian)
+        cube.X = cube.RangeX * Math.Sin((cube.PhaseX + RandomNumbers.Between(-1, 0)) * Radian)
+        cube.Y = cube.RangeY * Math.Cos((cube.PhaseY + RandomNumbers.Between(-1, 1)) * Radian)
         cube.Distance = cube.RangeZ * (1 + Math.Sin(cube.PhaseZ * Radian) ^ 2)
     End Sub
 

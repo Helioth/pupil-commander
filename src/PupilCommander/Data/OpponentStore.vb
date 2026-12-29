@@ -1,11 +1,6 @@
 ''' <summary>The opponents kept in the database.</summary>
 Public Class OpponentStore
 
-    ' The pupils have six fights on their first day and three on the other days.
-    Private Const FightsOfBeginners As Integer = 6
-    Private Const FightsOfOthers As Integer = 3
-    Private Const HighestBeginnerLevel As Integer = 2
-
     Private ReadOnly database As Database
 
     Public Sub New(database As Database)
@@ -43,12 +38,12 @@ Public Class OpponentStore
         Return byLevel
     End Function
 
-    ''' <summary>Chooses opponents two levels below the pupil: they are easier to beat and still give two points.
-    ''' When there are not enough of them, the list goes on with the next level, then with the level of the pupil.</summary>
+    ''' <summary>Chooses opponents two levels below the pupil, see <see cref="OpponentRules"/>. When there are not enough of
+    ''' them, the list goes on with the next level, then with the level of the pupil.</summary>
     Private Function ChooseForLevel(server As GameServer, level As Integer) As List(Of String)
-        Dim needed As Integer = If(level <= HighestBeginnerLevel, FightsOfBeginners, FightsOfOthers)
+        Dim needed As Integer = OpponentRules.NeededByPupil(level)
         Dim names As New List(Of String)
-        For offset As Integer = -2 To 0
+        For offset As Integer = -OpponentRules.LevelsBelowPupil To 0
             If names.Count >= needed Then Exit For
             names.AddRange(database.Query(
                 "SELECT name FROM opponents WHERE server = @1 AND level = @2 ORDER BY RANDOM() LIMIT @3",

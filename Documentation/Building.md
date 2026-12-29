@@ -2,7 +2,7 @@
 
 ## What you need
 
-- The .NET SDK, or Visual Studio 2022 with the *.NET desktop development* workload. Version 1.3.0 was built with the SDK 7.0.410; the others were not tried.
+- The .NET SDK, or Visual Studio 2022 with the *.NET desktop development* workload. Versions 1.3.0 and 1.3.1 were built with the SDK 7.0.410; the others were not tried.
 - An internet connection for the first build, which downloads the packages from nuget.org.
 
 You do not need the developer pack of .NET Framework 4.8: a package provides its reference files.
@@ -17,7 +17,7 @@ dotnet build -c Release PupilCommander.sln
 
 The program is then in `src/PupilCommander/bin/Release/net48/`. Copy the whole folder to install it.
 
-This also works on Linux: version 1.3.0 was built there.
+This also works on Linux: versions 1.3.0 and 1.3.1 were built there.
 
 ## With Visual Studio
 

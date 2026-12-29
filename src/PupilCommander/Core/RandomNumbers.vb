@@ -6,23 +6,22 @@ Public NotInheritable Class RandomNumbers
     Private Sub New()
     End Sub
 
-    ''' <summary>Draws a number from <paramref name="lowest"/> to <paramref name="limit"/> - 1.</summary>
-    ''' <remarks>The limit itself is never drawn, except when both values are equal. Version 1.2.11 worked
-    ''' this way everywhere, and the ranges written in the callers rely on it.</remarks>
-    ''' <returns>The number, or 0 when the limit is below the lowest value.</returns>
-    Public Shared Function Between(lowest As Integer, limit As Integer) As Integer
-        If limit < lowest Then Return 0
+    ''' <summary>Draws a number from <paramref name="lowest"/> to <paramref name="highest"/>, both included.</summary>
+    ''' <returns>The number, or 0 when the highest value is below the lowest one.</returns>
+    Public Shared Function Between(lowest As Integer, highest As Integer) As Integer
+        If highest < lowest Then Return 0
         SyncLock Generator
-            Return Generator.Next(lowest, limit)
+            ' Generator.Next(lowest, highest + 1) would fail with the highest possible Integer.
+            Return CInt(lowest + Math.Floor(Generator.NextDouble() * (CLng(highest) - lowest + 1)))
         End SyncLock
     End Function
 
-    ''' <summary>Draws a character of a text. The last one is never drawn, see <see cref="Between"/>.</summary>
+    ''' <summary>Draws a character of a text.</summary>
     Public Shared Function CharacterOf(text As String) As Char
-        Return text(Between(1, text.Length) - 1)
+        Return text(Between(0, text.Length - 1))
     End Function
 
-    ''' <summary>Draws an item of a list. The last one is never drawn unless it is alone, see <see cref="Between"/>.</summary>
+    ''' <summary>Draws an item of a list.</summary>
     Public Shared Function ItemOf(items As IReadOnlyList(Of String)) As String
         Return items(Between(0, items.Count - 1))
     End Function

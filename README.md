@@ -38,7 +38,7 @@ To see it at work without the game, open **Tool > Offline predictor**, type a nu
 | [Architecture](Documentation/Architecture.md) | Finding your way in the source code |
 | [Database](Documentation/Database.md) | Tables, settings, import and export files |
 | [Building](Documentation/Building.md) | Compiling the program |
-| [Changelog](Documentation/Changelog.md) | What changed in version 1.3.0 |
+| [Changelog](Documentation/Changelog.md) | What changed since version 1.2.11 |
 | [Credits and third-party components](Documentation/Credits.md) | Who made what, and under which licence |
 | [Original user manual](Documentation/PupilCommanderUserManual.doc) (Word, 86 pages, 2012) | The complete manual of that time, with pictures of every window |
 | [Original release topic](Documentation/ForumotionReleaseTopic.txt) | The announcement made on the MyBrute forum |

@@ -1,6 +1,6 @@
 # FAQ
 
-These answers are for version 1.3.0. The program also has its own FAQ (**MyBrute Help > Pupil Commander FAQ**) and the [original manual](PupilCommanderUserManual.doc) has a longer one. Both were written while the game was open, and are kept as they were.
+These answers are for version 1.3.1. The program also has its own FAQ (**MyBrute Help > Pupil Commander FAQ**) and the [original manual](PupilCommanderUserManual.doc) has a longer one. Both were written while the game was open, and are kept as they were.
 
 ## Today
 

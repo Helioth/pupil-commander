@@ -71,7 +71,7 @@ The list of graphic codes: `code` and `enabled`.
 
 ## Databases of older versions
 
-Versions 1.1.0, 1.1.2, 1.1.4, 1.1.5, 1.2.0, 1.2.6 and 1.2.10 added columns. When the program opens an older database, it adds the missing ones with their usual values. Version 1.3.0 did not change the tables, so version 1.2.11 can still open the same file.
+Versions 1.1.0, 1.1.2, 1.1.4, 1.1.5, 1.2.0, 1.2.6 and 1.2.10 added columns. When the program opens an older database, it adds the missing ones with their usual values. Versions 1.3.0 and 1.3.1 did not change the tables, so version 1.2.11 can still open the same file.
 
 ## Import and export files
 

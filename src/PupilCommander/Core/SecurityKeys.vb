@@ -37,7 +37,7 @@ Public NotInheritable Class SecurityKeys
     Public Shared Function NewRandomKey() As String
         Dim key(31) As Char
         For position As Integer = 0 To key.Length - 1
-            key(position) = ChrW(RandomNumbers.Between(55, 117))
+            key(position) = ChrW(RandomNumbers.Between(55, 116)) ' The game used these 62 characters.
         Next
         Return New String(key)
     End Function

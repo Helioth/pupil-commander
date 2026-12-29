@@ -1,6 +1,6 @@
 # User guide
 
-This guide describes version 1.3.0. The [original manual](PupilCommanderUserManual.doc) covers the same windows in more detail and with pictures; it was written for version 1.2.10 and earlier.
+This guide describes version 1.3.1. The [original manual](PupilCommanderUserManual.doc) covers the same windows in more detail and with pictures; it was written for version 1.2.10 and earlier.
 
 The game is closed. The sections marked **(game)** describe functions that need its servers and that no longer give any result.
 
@@ -61,10 +61,10 @@ This window decides the names and the look of the new pupils. Open it from the h
 
 1. *Prefix*: at most 5 characters.
 2. *Totally random sequence*: a number of characters taken among letters and digits, digits only or letters only.
-3. *Pronounceable name*: a number of syllables between the two limits.
-4. *Number at the end*: a number between the two limits.
+3. *Pronounceable name*: a number of syllables between the two limits, both included. Half of these names start with a consonant, the others with a vowel.
+4. *Number at the end*: a number between the two limits, both included, with at most 9 digits.
 
-Keep the whole name within 16 characters. A longer name is cut at its first hyphen when the pupil is stored.
+The whole name has at most 16 characters. When your choices need more, the program keeps the prefix and the number, and shortens the rest: shorter syllables first, then fewer of them.
 
 **Graphics.** Choose one of these:
 

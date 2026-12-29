@@ -42,17 +42,19 @@ Public Class IpStore
     End Function
 
     ''' <summary>Estimates the number of addresses of the provider from the networks already seen: each one counts for
-    ''' 255 addresses, and the fewer new networks appear among the addresses, the better they are all known.</summary>
+    ''' 255 addresses, and the fewer networks there are among the addresses, the better they are all known.</summary>
     Private Function AppendPoolEstimate(report As StringBuilder) As Long
         Dim addresses As List(Of String) = database.Query("SELECT DISTINCT ip FROM ips", Function(row) row.Text("ip")).
             Where(Function(ip) ip.Contains(".")).ToList()
         Dim networks As Integer = addresses.Select(Function(ip) String.Join(".", ip.Split("."c).Take(3))).Distinct().Count()
-        ' The first network is not counted as a new one.
-        Dim newNetworks As Integer = Math.Max(networks - 1, 0)
-        Dim poolSize As Long = networks * 255L
-        If newNetworks < addresses.Count Then poolSize = CLng(Math.Round(poolSize / (1.0 - newNetworks / addresses.Count)))
+        Dim poolSize As Long = 0
+        If addresses.Count > 0 Then
+            ' As long as every address has its own network, the pool would look infinite: one of them is then left out.
+            Dim unknownShare As Double = Math.Min(networks, addresses.Count - 1) / addresses.Count
+            poolSize = CLng(Math.Round(networks * 255L / (1.0 - unknownShare)))
+        End If
         report.Append("Based on stored IPs, the estimate of your IP pool size is ").Append(poolSize.ToString("##,##0")).
-               Append(" IPs (").Append(addresses.Count).Append(" distinct IPs split into ").Append(newNetworks).
+               Append(" IPs (").Append(addresses.Count).Append(" distinct IPs split into ").Append(networks).
                AppendLine(" distinct first three octets).").AppendLine()
         Return poolSize
     End Function
@@ -62,7 +64,7 @@ Public Class IpStore
         If successful = 0 Then Return
         Dim failed As Long = CountByResult(server, False)
         ' An address is used up after two pupils with experience or after one pupil without.
-        Dim usedUp As Long = failed - 1 + database.QueryNumber(
+        Dim usedUp As Long = failed + database.QueryNumber(
             "SELECT COUNT(DISTINCT ip) FROM ips WHERE server = @1 " &
             "AND ip NOT IN (SELECT ip FROM ips WHERE xp = 0 AND server = @1) " &
             "AND ip NOT IN (SELECT ip FROM ips WHERE xp = 1 AND server = @1 GROUP BY ip HAVING COUNT(ip) < 2)", server.Code)
@@ -70,7 +72,7 @@ Public Class IpStore
         Dim remaining As Long = CLng(Math.Max((poolSize - usedUp) * successRate, 0))
         report.Append("The estimate of the remaining number of XP IPs on ").Append(server.Code).Append(" is ").
                Append(remaining.ToString("##,##0")).Append(" (unused XP ratio of ").
-               Append((remaining / poolSize).ToString("##0%")).AppendLine(").")
+               Append((remaining / Math.Max(poolSize, 1)).ToString("##0%")).AppendLine(").")
     End Sub
 
     Private Function CountByResult(server As GameServer, gaveExperience As Boolean) As Long

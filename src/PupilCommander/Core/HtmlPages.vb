@@ -46,10 +46,6 @@ End Class
 ''' <summary>Shows the opponents by server and level, and says which ones are missing.</summary>
 Public NotInheritable Class OpponentsPage
 
-    ''' <summary>A pupil has six fights on its first day and three on the other days.</summary>
-    Private Const NeededAtLevelZero As Integer = 6
-    Private Const NeededAtOtherLevels As Integer = 3
-
     Private Sub New()
     End Sub
 
@@ -66,7 +62,7 @@ Public NotInheritable Class OpponentsPage
                     StartServer(page, opponent)
                 Else
                     For level As Integer = previous.Level + 1 To opponent.Level - 1
-                        AppendMissing(page, NeededAtOtherLevels, level)
+                        AppendMissing(page, OpponentRules.NeededAtLevel(level), level)
                     Next
                     page.Append("<br>")
                 End If
@@ -96,7 +92,7 @@ Public NotInheritable Class OpponentsPage
 
     Private Shared Sub EndLevel(page As StringBuilder, level As Integer, count As Integer)
         page.Append(HtmlPage.TableEnd & "<br>")
-        Dim needed As Integer = If(level = 0, NeededAtLevelZero, NeededAtOtherLevels)
+        Dim needed As Integer = OpponentRules.NeededAtLevel(level)
         If level <> Pupil.UnknownLevel AndAlso count < needed Then AppendMissing(page, needed - count, level)
     End Sub
 

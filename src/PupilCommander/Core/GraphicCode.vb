@@ -27,8 +27,8 @@ Public NotInheritable Class GraphicCode
 
     Private Const PartCount As Integer = 16
 
-    ' First value that is never drawn for each part; 0 stands for a part that never changes.
-    Private Shared ReadOnly Limits As Integer() = {1, 1, 7, 11, 5, 1, 1, 6, 0, 0, 0, 5, 9, 19, 19, 19}
+    ' Highest value drawn for each part; 0 stands for a part that never changes.
+    Private Shared ReadOnly HighestValues As Integer() = {1, 1, 7, 11, 5, 1, 1, 6, 0, 0, 0, 5, 9, 19, 19, 19}
 
     Private Sub New()
     End Sub
@@ -64,7 +64,7 @@ Public NotInheritable Class GraphicCode
     End Function
 
     Private Shared Function DrawRandom() As String
-        Return String.Join(";", Limits.Select(Function(limit) If(limit = 0, 0, RandomNumbers.Between(0, limit))))
+        Return String.Join(";", HighestValues.Select(Function(highest) RandomNumbers.Between(0, highest)))
     End Function
 
 End Class

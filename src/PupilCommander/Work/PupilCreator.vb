@@ -184,10 +184,14 @@ Public Class PupilCreator
         If Not result.AlreadyExists Then StoreResult(result)
     End Sub
 
-    ''' <returns>False when the name is already taken.</returns>
+    ''' <returns>False when the pupil was not created.</returns>
     Private Function CreateRequested(request As PupilRequest) As Boolean
         Dim masterKey As String = FindMasterKey(request.Server, request.Master)
-        If masterKey = "" OrElse control.MustStop Then Return True
+        If control.MustStop Then Return False
+        If masterKey = "" Then
+            view.Log("The unique pupil " & request.Name & " was not created on " & request.Server.Code & ". Aborted at " & Date.Now)
+            Return False
+        End If
         Dim pupil As New Pupil With {
             .Name = request.Name, .Master = request.Master, .Server = request.Server, .Password = request.Password}
         Dim result As CreationResult = Create(pupil, request.GraphicCode, masterKey, isRequested:=True)
