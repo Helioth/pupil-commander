@@ -17,7 +17,7 @@ Yes. Put your `PupilCommander.s3db` beside the program. A database of an older v
 No. The manual says that some calculations came from a server. In version 1.2.11 they were already part of the program.
 
 **Why does it not run on Linux or macOS?**
-It uses Windows Forms and .NET Framework 4.8. It starts under Wine with Wine Mono, which is how version 1.3.0 was tested, but some buttons appear without their text there.
+It uses Windows Forms and .NET Framework 4.8. It starts under Wine with Wine Mono, which is how versions 1.3.0 and 1.3.1 were tested, but some buttons appear without their text there.
 
 ## The program
 
@@ -46,6 +46,9 @@ Leave them empty. The training read them in the game. Without the game, the sear
 
 **Why are the levels not imported?**
 The training read the real level of each pupil, so an imported pupil starts at level -1, which means unknown. To keep the levels, change them in the database with an SQLite program.
+
+**Why do some of my pupils have a name without its end?**
+Before version 1.3.1, a pupil with a name longer than 16 characters was stored under the part before its first hyphen: `sioc-laorkeofeauv` became `sioc`. The program cannot guess the missing part. If you have an older file with the whole names, erase the pupils with a cut name, then import that file: the names are now kept whole.
 
 **Are my passwords safe?**
 No. They are plain text in the database and in the exported files.

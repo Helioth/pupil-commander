@@ -55,7 +55,7 @@ A thread is never killed. The work looks at `WorkControl.MustStop` between two s
 
 Every brute had its own host name. To avoid one name lookup per brute, `ServerProxies` finds the address of each server once and uses it as a proxy.
 
-The game is closed, so this part cannot be tried any more. During the rewriting, it was compared with version 1.2.11 on a small local server that imitates the pages the program reads: both sent the same requests, apart from the changes listed in the [changelog](Changelog.md).
+The game is closed, so this part cannot be tried any more. During the rewriting, it was compared with version 1.2.11 on a small local server that imitates the pages the program reads: both sent the same requests, apart from the changes listed in the [changelog](Changelog.md). Version 1.3.1 was compared with version 1.3.0 in the same way.
 
 ## Forecasts
 
@@ -76,10 +76,12 @@ These look like mistakes. They were already in version 1.2.11 and are kept, so t
 | In the predictor, the levels wrap around at 9999. | `OfflinePredictorForm` |
 | In the *About* window, the drag of the balls uses the horizontal speed for both directions, and the nearest cubes are drawn first. | `BouncingBalls`, `SpinningCubes` |
 
-Version 1.3.1 corrected the other ones: see the [changelog](Changelog.md).
+Version 1.3.0 had also kept mistakes in the names, the random choices, the opponents window, the report on the IP addresses and the log of the unique pupil. Version 1.3.1 corrected them: see the [changelog](Changelog.md).
 
 ## Easy to mistake for a bug
 
 - `OpponentRules` gives six opponents to the pupils up to level 2, while the opponents window asks for six opponents at level 0 and three at each other level. Both say the same thing: a pupil fights two levels below its own, so the pupils of levels 0, 1 and 2 all take their opponents at level 0.
 - `SecurityKeys.NewRandomKey` draws the characters 55 to 116 only. These are the 62 characters that the game used.
+- `BruteName.Normalize` accepts names longer than 16 characters and never cuts them. Only `NameGenerator` limits the length, for the names that it invents.
+- The program does not repair the names that an older version had cut, such as `sioc` for `sioc-laorkeofeauv`. The database does not contain the missing part, and a short name can also be the real name of a brute. See the [FAQ](FAQ.md#database).
 - `RandomNumbers.Between` can draw both of its limits. The index of the last item of a list is therefore its number of items minus 1.

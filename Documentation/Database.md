@@ -91,7 +91,7 @@ sioc-dwqr;;;DE;
 
 | Field | Rule |
 | --- | --- |
-| Name | Required |
+| Name | Required. Kept whole, even with more than 16 characters |
 | ID, master, password | May be empty, but the semicolons must stay |
 | Server | Required: `COM`, `FR`, `ES` or `DE` |
 | Level | Ignored |

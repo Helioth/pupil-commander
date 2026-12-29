@@ -14,7 +14,7 @@ This version corrects mistakes that version 1.3.0 had kept from version 1.2.11.
 - Half of the pronounceable names now start with a vowel. Before, this only happened after an empty syllable.
 - The name generator could draw an empty syllable, and even invent a name with nothing after the prefix.
 - The names invented by the program have at most 16 characters. With the usual settings, about 5 % of them were longer.
-- A pupil with a name longer than 16 characters was stored under the part before its first hyphen: `sioc-laorkeofeauv` became `sioc`. A name is no longer cut, neither for a pupil nor for a master or an opponent. The pupils already stored under a cut name are not corrected, because the rest of their name is lost.
+- A pupil with a name longer than 16 characters was stored under the part before its first hyphen: `sioc-laorkeofeauv` became `sioc`. A name is no longer cut, neither for a pupil nor for a master or an opponent. The pupils already stored under a cut name are not corrected, because the database does not contain the rest of their name. The [FAQ](FAQ.md#database) says how to get them back from an older file.
 - The character `^` was accepted in names. It is now removed. The training corrects the names already stored, as it does for the other characters.
 - Removing a character could leave two hyphens or two dots in a row. They now become one.
 - The prefix is limited to 5 characters again. Version 1.3.0 had lost this limit.

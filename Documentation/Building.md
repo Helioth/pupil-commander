@@ -42,4 +42,6 @@ On Linux, the program starts under Wine with Wine Mono. The text of some buttons
 
 1. Change `<Version>` in `src/PupilCommander/PupilCommander.vbproj`. It is the only place where the number is written.
 2. Add the changes at the top of `src/PupilCommander/VersionHistory.txt`, which the program shows in **Tool > Version history**.
-3. Build with `-p:DebugType=none`, so that the program does not contain the paths of your computer. Put the output folder in a ZIP file with the licence and the credits.
+3. Build with `-p:DebugType=none`, so that the program does not contain the paths of your computer. Put the output folder in a ZIP file with the licence, the credits, the original manual and a short text that explains how to start the program.
+4. Start the program from the extracted ZIP file.
+5. Change the name of the ZIP file in `README.md`, then publish it as a release on GitHub.

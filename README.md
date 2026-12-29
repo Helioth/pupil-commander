@@ -2,7 +2,7 @@
 
 Pupil Commander is a Windows program for the original **MyBrute** game by Motion Twin (mybrute.com, labrute.fr, elbruto.es and meinbrutalo.de). It created pupils for your brutes, trained them every day, and predicted what any brute would become at any level.
 
-Sioc and niall0s wrote it between 2011 and 2013. The last version of that time was 1.2.11. Version 1.3.0 is the same program with its source code reorganised, some bugs fixed, and .NET Framework 4.8 in place of 2.0.
+Sioc and niall0s wrote it between 2011 and 2013. The last version of that time was 1.2.11. Version 1.3.0 is the same program with its source code reorganised, some bugs fixed, and .NET Framework 4.8 in place of 2.0. Version 1.3.1 corrects older mistakes that 1.3.0 had kept.
 
 ## What still works
 
@@ -20,7 +20,7 @@ The source code of the second column is complete and is kept as a record of how 
 
 ## Getting started
 
-1. Download `PupilCommander-1.3.0.zip` from the [latest release](https://github.com/Helioth/pupil-commander/releases/latest).
+1. Download `PupilCommander-1.3.1.zip` from the [latest release](https://github.com/Helioth/pupil-commander/releases/latest).
 2. Extract the whole folder somewhere you may write, for example in your documents. The program creates its database beside itself.
 3. Start `PupilCommander.exe`. It needs Windows with .NET Framework 4.8, which Windows 10 (since May 2019) and Windows 11 already have.
 
